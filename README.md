@@ -71,4 +71,4 @@ Pila.java: implementación de pila con métodos push, pop, peek, isEmpty.
 
 EditorTexto.java: contiene el menú interactivo y la lógica de edición.
 
-Proyecto desarrollado por  Manuela Alejandra Toro Arias, como parte del curso de estructuras de datos en Java. Organización, documentación clara y evidencia visual.
+Este proyecto fue hecho por Manuela Alejandra Toro Arias como entrega individual para la actividad de  estructuras de datos en Java, documentación clara y evidencia visual.
